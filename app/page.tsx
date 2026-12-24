@@ -104,7 +104,7 @@ export default function LandingPage() {
 
             {/* Ahorro — héroe */}
             <div style={{ fontSize: 22, fontWeight: 900, color: '#16A34A', marginBottom: 4 }}>Ahorrás $20.000 por mes</div>
-            <div style={{ fontSize: 13, color: '#888', marginBottom: 32, paddingBottom: 28, borderBottom: '1px solid #F0EDE8' }}>🔒 Precio congelado hasta diciembre 2026</div>
+            <div style={{ fontSize: 13, color: '#888', marginBottom: 32, paddingBottom: 28, borderBottom: '1px solid #F0EDE8' }}>🔒 Precio congelado hasta febrero de 2027</div>
 
             <ul style={{ textAlign: 'left', listStyle: 'none', marginBottom: 36 }}>
               {[
@@ -142,7 +142,7 @@ export default function LandingPage() {
         {[
           {
             q: '¿Cuánto cuesta RutaPet?',
-            a: 'El precio regular es $49.900 ARS/mes. Si contratás durante el período de prueba, el precio queda congelado en $29.900 ARS/mes hasta diciembre 2026.'
+            a: 'El precio regular es $49.900 ARS/mes. Si contratás durante el período de prueba, el precio queda congelado en $29.900 ARS/mes hasta febrero de 2027.'
           },
           {
             q: '¿Hay período de prueba?',
